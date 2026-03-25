@@ -1,0 +1,84 @@
+
+.Book_Table_heading{
+    color: var(--Neutral-07, #2C2F24);
+text-align: center;
+
+/* Headline/H1 */
+font-family: "Playfair Display";
+font-size: 100px;
+font-style: normal;
+font-weight: 400;
+line-height: 96px; /* 96% */
+}
+.Book_a_table_container{
+    /* background-color: blue; */
+    width:fit-content
+}
+.Book_a_table_container p{
+    /* background-color: black; */
+    width: 545px;
+    margin-top: 24px;
+}
+.Reserve_page{
+    background: var(--Neutral-01, #f7f1f1);
+    display: flex;
+   align-items: center;
+    flex-direction: column;
+}
+.form_Booking{
+   width: 812px;
+height: auto;
+flex-shrink: 0;
+border-radius: 16px;
+border: 1px solid var(--Neutral-01, #FFF);
+background: var(--Neutral-01, #FFF);
+mix-blend-mode: hard-light;
+padding: 20px;
+/* 1 */
+box-shadow: 0 2.979px 59.574px 0 rgba(0, 0, 0, 0.08);
+}
+.form_content{
+  min-height: 100px;
+  width:auto;
+
+  /* background-color: black; */
+}
+.form_content input,
+.form_content select,
+.form_content textarea{
+    
+      width: 100%;
+  padding: 12px 18px;
+  border: 1px solid #504c4c;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form_content input:focus,
+.form_content textarea:focus {
+  border-color: #b83333;
+}
+.grp-1{
+    display: flex;
+    gap: 24px; 
+}
+.grp-2{
+   display: flex;
+  gap: 24px;             
+  margin-bottom: 20px;
+  width: 100%;            
+  box-sizing: border-box;
+
+}
+.grp-2 > div {
+  flex: 1;               
+  box-sizing: border-box;
+}
+.grp-1 > div {
+  flex: 1;               
+  box-sizing: border-box;
+}
+.form_content > div {
+  margin-bottom: 20px;
+}

@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz@0,9..40;1,9..40&display=swap');
+
+
+.landing_page {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.Bg {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.over_img_text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Center horizontally and vertically */
+    text-align: center;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 2;
+    gap:20px;
+}
+
+.t1 {
+    color: #2C2F24;
+    text-align: center;
+
+    /* Headline/H1 */
+    font-family: "Playfair Display";
+    font-size: 100px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 96px;
+    /* 96% */
+}
+.t2{
+    color: var(--Neutral-07, #2C2F24);
+text-align: center;
+/* background-color: #AD343E; */
+/* Body/20px/Regular */
+font-family: "DM Sans";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 32px; /* 160% */
+
+}
+.t3{
+    /* background-color: antiquewhite; */
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+#BOOK{
+    display: flex;
+padding: 20px 32px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 118px;
+background: #AD343E;
+color:white;
+outline: none;
+border:none;
+}
+#EXPLORE{
+  display: flex;
+padding: 20px 32px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 118px;
+border: 1.5px solid var(--Neutral-07, #2C2F24);
+}
+.Browse_head_menu{
+    color: var(--Neutral-07, #2C2F24);
+text-align: center;
+padding:  40px;
+
+/* Headline/H2 */
+font-family: "Playfair Display";
+font-size: 55px;
+font-style: normal;
+font-weight: 500;
+line-height: 60.5px; /* 110% */
+}
+.Cards{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+.icon_parent{
+    width: 306px;
+height: 375px;
+
+border-radius: 12px;
+border: 1.5px solid var(--Neutral-03, #DBDFD0);
+background: var(--Neutral-01, #FFF);
+display: flex;
+justify-content: center;
+
+/* flex-direction: column; */
+/* background-color: #AD343E; */
+}
+
+.icon_circle{
+    height:72px;
+    width: 72px;
+    background-color:#F3F3F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+.icon-{
+    height: 36px;
+    width: 36px;
+
+}
+.Card_Content_heading{
+    color: var(--Neutral-06, #414536);
+text-align: center;
+
+display: inline-flex;  
+font-family: "DM Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+/* line-height: 24px;  */
+
+justify-content: center;
+align-items: center;
+background-color: #AD343E;
+height: 30px;
+}
+.Homepage_continuation{
+    margin-top: 70px;
+    width: 100%;
+height: 750px;
+flex-shrink: 0;
+background: var(--Neutral-02, #F9F9F7);
+display: flex;
+gap: 130px;
+align-items: center;
+
+}
+.contt{
+    margin-left: 142px;
+    margin-top: -100px;
+  
+}
+.cont{
+    width: 400px;
+height: auto;
+margin-top: -105px;
+position: relative;
+}
+.Homepage_continuation h2{
+    color: var(--Neutral-07, #2C2F24);
+
+/* Headline/H2 */
+font-family: "Playfair Display";
+font-size: 55px;
+font-style: normal;
+font-weight: 500;
+line-height: 60.5px; /* 110% */
+width: 557px;
+
+}
+.health_food{
+margin-top: -10%;
+}
+.Homepage_continuation p{
+   width: 557px;
+   color: var(--Neutral-07, #2C2F24);
+
+/* Body/18px/Medium */
+font-family: "DM Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: 28px; /* 155.556% */
+ margin-top: 24px;
+}
+.Visit{
+    height: 280px;;
+    width:280px;
+    /* background-color:rgba(71, 71, 71, 1) */
+    border-radius: 12px;
+background: #474747;
+z-index:2;
+position: absolute;
+margin-left:180px;
+margin-top: -200px;
+text-align: center;
+}
+.Visit h5{
+    color: var(--Neutral-01, #FFF);
+
+/* Headline/H3 */
+font-family: "DM Sans";
+font-size: 26px;
+font-style: normal;
+font-weight: 400;
+line-height: 30px; /* 125% */
+letter-spacing: -0.72px;
+margin-top: 10px;
+}
+.health_food button{
+   display: flex;
+padding: 20px 32px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+
+border-radius: 118px;
+border: 1.5px solid var(--Neutral-07, #2C2F24);
+margin-top: 30px;
+}
